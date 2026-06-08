@@ -20,51 +20,10 @@ The website showcases practical applications of:
 The project serves as a practical portfolio piece demonstrating the ability to build a functional, attractive, and device-friendly website using only HTML and CSS.
 
 ## Folder Structure
-PracticaCSSFinal/
-│
-├── index.html # Main landing page (personal profile)
-│
-├── pages/
-│ ├── buscar.html # Search page (receives GET data)
-│ ├── portafolio.html # Portfolio page (HTML/CSS concepts)
-│ │
-│ └── cto/
-│ └── contacto.html # Contact page (forms & validation)
-│
-├── css/
-│ ├── general.css # Global styles for all pages
-│ ├── index.css # Specific styles for index.html
-│ ├── buscar.css # Specific styles for buscar.html
-│ ├── contacto.css # Specific styles for contacto.html
-│ └── portafolio.css # Specific styles for portafolio.html
-│
-├── img/
-│ ├── mundito.ico # Favicon
-│ ├── html.png # HTML icon
-│ ├── css.png # CSS icon
-│ ├── html_semantico.jpg # Semantic HTML diagram
-│ ├── box_model.jpg # CSS Box Model diagram
-│ ├── flexbox_grid.jpg # Flexbox vs Grid comparison
-│ │
-│ ├── espe/
-│ │ └── imagenEjemploEspe.png # University logo
-│ │
-│ └── screenshots/ # Screenshots for README
-│ ├── vista-escritorio.png
-│ ├── vista-movil.png
-│ ├── menu-columna.png
-│ ├── formulario-apilado.png
-│ ├── tabla-responsiva.png
-│ ├── portafolio-page.png
-│ └── imagen-responsiva.png
-│
-├── audio/
-│ └── audioEjemploA7X.mp3 # Local audio file
-│
-├── video/
-│ └── videoEjemploDiagnostica.mp4 # Local video file
-│
-└── README.md # Project documentation
+| Page | Screenshot |
+|------|------------|
+| **Folder Structure** | ![Folder Structure](img/screenshots/EstructuraCarpetas.png) |
+
 
 ## Screenshots
 

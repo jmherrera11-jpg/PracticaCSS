@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portafolio de Conceptos HTML y CSS</title>
+    <link rel="icon" href="../img/mundito.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/portafolio.css">
+</head>
+
+<body>
+
+    
+    <header>
+        <h1> Portafolio: Conceptos HTML y CSS</h1>
+        <p>Explorando los fundamentos del diseño web moderno y responsivo.</p>
+    </header>
+
+    <nav>
+        <a href="../index.html">
+            <i class="fa-solid fa-house"></i> Inicio
+        </a>
+        <a href="buscar.html">Buscar</a>
+        <a href="cto/contacto.html">
+            <i class="fa-solid fa-envelope"></i> Contacto
+        </a>
+        <a href="portafolio.html" style="background-color: #1b7505; color: white;">Portafolio</a>
+    </nav>
+    
+    <main>
+        
+        <section id="intro-portafolio">
+            <h2>¿Por qué HTML y CSS son la base de la web?</h2>
+            <p>
+                <strong>HTML (HyperText Markup Language)</strong> proporciona la <strong>estructura</strong> y el <strong>contenido semántico</strong> de una página web.
+                <strong>CSS (Cascading Style Sheets)</strong> se encarga de la <strong>presentación visual</strong>: colores, tipografías, disposición y adaptación a diferentes dispositivos.
+                Juntos, permiten crear experiencias digitales accesibles, atractivas y responsivas.
+            </p>
+            <a href="#tabla_habilidades" class="btn_cta">Ver mi progreso <i class="fa-solid fa-arrow-down"></i></a>
+        </section>
+
+        
+        <section>
+            <h2>Pilares del Desarrollo Frontend</h2>
+            <article class="card">
+                <h3><i class="fa-solid fa-code"></i> HTML Semántico</h3>
+                <p>
+                    Usar etiquetas como <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code> y <code>&lt;footer&gt;</code>
+                    mejora la accesibilidad, el SEO y la mantenibilidad del código.
+                </p>
+                <figure>
+                    <img src="../img/html_semantico.jpg" alt="Ejemplo de estructura HTML semántica">
+                    <figcaption>Estructura típica de una página con HTML semántico.</figcaption>
+                </figure>
+            </article>
+
+          
+            <article class="card">
+                <h3><i class="fa-solid fa-cube"></i> Modelo de Caja (Box Model)</h3>
+                <p>
+                    Todo elemento en CSS es una caja con: <strong>contenido</strong>, <strong>relleno (padding)</strong>, <strong>borde (border)</strong> y <strong>margen (margin)</strong>.
+                    Controlar estas capas es clave para el diseño responsivo.
+                </p>
+                <figure>
+                    <img src="../img/box_model.jpg" alt="Diagrama del modelo de caja CSS">
+                    <figcaption>Box Model: margin, border, padding y content.</figcaption>
+                </figure>
+            </article>
+
+            
+            <article class="card">
+                <h3><i class="fa-solid fa-table-cells-large"></i> Flexbox & CSS Grid</h3>
+                <p>
+                    <strong>Flexbox</strong> organiza elementos en una dimensión (fila o columna). <strong>Grid</strong> trabaja en dos dimensiones.
+                    Ambos son fundamentales para el diseño responsivo sin necesidad de flotadores o posicionamientos complejos.
+                </p>
+                <figure>
+                    <img src="../img/flexbox_grid.jpg" alt="Comparación Flexbox vs Grid">
+                    <figcaption>Flexbox para componentes, Grid para layouts completos.</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <section id="tabla_habilidades">
+            <h2>Mi progreso en CSS avanzado</h2>
+            <table class="tabla_habilidades">
+                <caption>Autoevaluación de competencias Abril 2026</caption>
+                <thead>
+                    <tr>
+                        <th>Habilidad / Concepto</th>
+                        <th>Nivel actual</th>
+                        <th>Progreso</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Selectores CSS clase, ID, etiqueta</td>
+                        <td>Intermedio</td>
+                        <td><progress value="85" max="100"></progress> 85%</td>
+                    </tr>
+                    <tr>
+                        <td>Modelo de caja y box-sizing</td>
+                        <td>Avanzado</td>
+                        <td><progress value="95" max="100"></progress> 95%</td>
+                    </tr>
+                    <tr>
+                        <td>Flexbox</td>
+                        <td>Intermedio</td>
+                        <td><progress value="75" max="100"></progress> 75%</td>
+                    </tr>
+                    <tr>
+                        <td>CSS Grid</td>
+                        <td>Básico</td>
+                        <td><progress value="50" max="100"></progress> 50%</td>
+                    </tr>
+                    <tr>
+                        <td>Media Queries (responsivo)</td>
+                        <td>Intermedio</td>
+                        <td><progress value="80" max="100"></progress> 80%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        
+        <section>
+            <h2>Tiempo dedicado al aprendizaje</h2>
+            <p>Horas promedio de estudio semanal:</p>
+            <meter value="5" min="0" max="20" optimum="15"></meter> 5 / 20 horas
+            <p class="centrado">Meta del curso: alcanzar 15 horas semanales.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jhon Herrera.</p>
+        <p>Practica HTML semántico, CSS responsivo y buenas prácticas.</p>
+    </footer>
+
+</body>
+
+</html>

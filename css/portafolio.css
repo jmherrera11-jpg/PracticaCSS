@@ -1,0 +1,108 @@
+/* ============================================================
+   BLOQUE 1: ENCABEZADO DE PORTAFOLIO
+   ============================================================ */
+header {
+    background-color: #1b7505; /* Verde institucional */
+}
+
+/* ============================================================
+   BLOQUE 2: SECCIÓN INTRODUCTORIA
+   Usa un ID para ser único en la página.
+   ============================================================ */
+#intro-portafolio {
+    background-color: #f7fff4;
+    border-left: 8px solid #dba112; /* Borde dorado para destacar */
+}
+
+#intro-portafolio h2 {
+    color: #0d1910; /* Cambio de color para contraste */
+}
+
+/* ============================================================
+   BLOQUE 3: TARJETAS DE CONTENIDO (ARTÍCULOS)
+   Uso de clase .card para crear un diseño de tarjetas.
+   ============================================================ */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    border-color: #1b7505;
+}
+
+.card h3 {
+    color: #1b7505;
+    margin-top: 0;
+    border-bottom: 2px solid #dba112;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* ============================================================
+   BLOQUE 4: FIGURA E IMÁGENES DENTRO DE TARJETAS
+   ============================================================ */
+.card figure {
+    margin: 15px 0;
+    text-align: center;
+}
+
+.card img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.card figcaption {
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* ============================================================
+   BLOQUE 5: TABLA DE HABILIDADES
+   ============================================================ */
+.tabla_habilidades th {
+    background-color: #0d1910; /* Fondo oscuro para cabecera */
+    color: white;
+}
+
+.tabla_habilidades td:first-child {
+    font-weight: bold;
+    color: #1b7505;
+}
+
+.tabla_habilidades progress {
+    width: 80%;
+    height: 12px;
+    border-radius: 6px;
+}
+
+/* ============================================================
+   BLOQUE 6: BOTÓN DE VER PROGRESO
+   ============================================================ */
+.btn_cta {
+    display: inline-block;
+    background-color: #dba112;
+    color: #0d1910;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.btn_cta:hover {
+    background-color: #1b7505;
+    color: white;
+    text-decoration: none;
+}

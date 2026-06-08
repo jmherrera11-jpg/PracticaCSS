@@ -22,6 +22,18 @@ header {
    BLOQUE 3: TARJETAS DE CONTENIDO (ARTÍCULOS)
    Uso de clase .card para crear un diseño de tarjetas.
    ============================================================ */
+
+.card_unit{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card_unit .card{
+    flex: 1 1 380px;
+}
+
 .card {
     background-color: #ffffff;
     border: 1px solid #dddddd;
@@ -29,7 +41,7 @@ header {
     padding: 20px;
     margin-bottom: 20px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    height: calc(40%);
 }
 
 .card:hover {
@@ -59,6 +71,7 @@ header {
     height: auto;
     border-radius: 8px;
     border: 1px solid #e0e0e0;
+    width: 250px;
 }
 
 .card figcaption {
@@ -67,6 +80,11 @@ header {
     margin-top: 8px;
 }
 
+.card p{
+    border-left: 3px solid #1b7505;
+    background-color: #e5f7e0;
+    border-radius: 5px;  
+}
 /* ============================================================
    BLOQUE 5: TABLA DE HABILIDADES
    ============================================================ */
@@ -105,4 +123,11 @@ header {
     background-color: #1b7505;
     color: white;
     text-decoration: none;
+}
+
+
+#intro-portafolio p{
+    border-left: 3px solid #1b7505;
+    background-color: #e5f7e0;
+    border-radius: 5px;
 }
